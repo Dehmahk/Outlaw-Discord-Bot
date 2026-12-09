@@ -1,0 +1,6 @@
+# Secrets and local state: never commit these
+.env
+bot.log
+calendar_state.json
+__pycache__/
+*.pyc
